@@ -1,0 +1,17 @@
+{
+  "name": "Whitetail Window",
+  "short_name": "Whitetail",
+  "description": "Deer movement forecast, hunting map and hunt log",
+  "id": "./whitetail-window.html",
+  "start_url": "./whitetail-window.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f150e",
+  "theme_color": "#2e4226",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
